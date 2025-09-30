@@ -1,4 +1,4 @@
-## Welcome to Pointer - Your well-being companion v01.0.0
+## Welcome to Pointer - Your well-being companion v0.0.1
 Pointer goes far beyond a simple command-line interface. It is your ally in combating imposter syndrome and striving for a healthy balance between productivity and mental well-being. Every hour, the program encourages you to connect with yourself, explore your feelings, and identify obstacles that may undermine your self-confidence.
 
 This software was born out of a common observation in the world of programming: we tend to focus on problems and obstacles, without paying enough attention to the moments when we have made progress or overcome difficulties. Pointer's goal is to regularly remind us of those moments when we have progressed smoothly, or even when obstacles have brought us a new perspective or an innovative solution.
